@@ -1,0 +1,164 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* MOBILE FIRST */
+@media (max-width: 600px) {
+  .container {
+    margin: 0;
+    height: 100vh;
+    border-radius: 0;
+    padding: 15px;
+  }
+}
+
+/* TÍTULO */
+h1 {
+  text-align: center;
+  font-size: 24px;
+}
+
+/* FORM */
+form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* BOTÕES */
+button {
+  padding: 10px 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #667eea;
+  color: white;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #5a67d8;
+}
+
+/* FILTROS */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  margin: 10px 0;
+}
+
+.filters button {
+  flex: 1;
+  font-size: 12px;
+}
+
+/* LISTA */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* ITEM */
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding: 12px;
+  background: #f4f4f4;
+  border-radius: 10px;
+  gap: 10px;
+}
+
+/* TEXTO */
+li span {
+  flex: 1;
+  word-break: break-word;
+  font-size: 14px;
+}
+
+/* COMPLETED */
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* BOTÕES DO ITEM */
+li div {
+  display: flex;
+  gap: 5px;
+}
+
+/* INPUT DE EDIÇÃO */
+li input {
+  flex: 1;
+}
+
+/* CONTADOR */
+.counter {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* 📱 MOBILE EXTRA PEQUENO */
+@media (max-width: 400px) {
+  h1 {
+    font-size: 20px;
+  }
+
+  input {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  button {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  li {
+    padding: 10px;
+  }
+}
+body {
+  -webkit-font-smoothing: antialiased;
+}
+button {
+  touch-action: manipulation;
+}
+button:active {
+  transform: scale(0.95);
+}
